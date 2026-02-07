@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Nice Try 😜</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    #noBtn {
+      position: absolute;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      border: none;
+      background-color: #dc3545;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>😏 You thought you could say no?</h1>
+  <p>Nice try… but nope 💖</p>
+
+  <button id="noBtn">No</button>
+
+  <script>
+    const btn = document.getElementById("noBtn");
+
+    function moveButton() {
+      const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    }
+
+    btn.addEventListener("mouseover", moveButton);
+    btn.addEventListener("touchstart", moveButton);
+
+    // Start somewhere random
+    moveButton();
+  </script>
+
+</body>
+</html>
